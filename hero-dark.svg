@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="316" viewBox="0 0 1280 316" role="img" aria-labelledby="title desc">
+  <title id="title">把界面做得锋利，也让它有生命力。</title>
+  <desc id="desc">创意开发者，位于深圳，专注浏览器界面、扩展程序与交互动效。</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6EFFD2"/>
+      <stop offset="1" stop-color="#FF8A68"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6EFFD2" stop-opacity="0"/>
+      <stop offset="0.48" stop-color="#6EFFD2" stop-opacity="0.9"/>
+      <stop offset="0.52" stop-color="#FF8A68" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FF8A68" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="40" y="38" width="206" height="32" rx="16" fill="none" stroke="#2A544D" stroke-width="1.5"/>
+  <circle cx="60" cy="54" r="4" fill="#6EFFD2">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="75" y="59" fill="#9CEBD8" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.3">创意开发者 · 深圳</text>
+  <text x="1240" y="59" text-anchor="end" fill="#6C9991" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.5">个人主页 / 2026</text>
+
+  <rect x="40" y="108" width="4" height="136" rx="2" fill="url(#accent)"/>
+  <text x="64" y="162" fill="#F2FCF8" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="66" font-weight="900" letter-spacing="1.5">把界面做得<tspan fill="#6EFFD2">锋利</tspan>，</text>
+  <text x="64" y="234" fill="#F2FCF8" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="66" font-weight="900" letter-spacing="1.5">也让它<tspan fill="#FF8A68">有生命力</tspan>。</text>
+
+  <line x1="638" y1="166" x2="904" y2="166" stroke="#23443F" stroke-width="1.3" stroke-dasharray="2 10"/>
+  <circle cx="648" cy="166" r="3.2" fill="#6EFFD2">
+    <animate attributeName="cx" values="648;894;648" dur="6.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="6.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="894" cy="166" r="2.6" fill="#FF8A68">
+    <animate attributeName="cx" values="894;648;894" dur="7.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.85;0.85;0" dur="7.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="1024" cy="166" r="108" fill="none" stroke="#6EFFD2" stroke-width="2" stroke-dasharray="4 15" opacity="0.58">
+    <animateTransform attributeName="transform" type="rotate" from="0 1024 166" to="360 1024 166" dur="24s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1024" cy="166" r="88" fill="none" stroke="#2A554E" stroke-width="1.6"/>
+  <g filter="url(#glow)">
+    <path d="M1002 132 L968 166 L1002 200" fill="none" stroke="#6EFFD2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1046 132 L1080 166 L1046 200" fill="none" stroke="#6EFFD2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1036 128 L1012 204" fill="none" stroke="#FF8A68" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g stroke="#2F5B54" stroke-width="1.5" fill="none">
+    <path d="M918 80V66H934"/><path d="M1130 80V66H1114"/>
+    <path d="M918 252V266H934"/><path d="M1130 252V266H1114"/>
+  </g>
+
+  <text x="64" y="282" fill="#82ADA5" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="15.5" font-weight="600" letter-spacing="1.2">浏览器界面 · 扩展程序 · 交互动效</text>
+  <line x1="40" y1="300" x2="1240" y2="300" stroke="#20423D" stroke-width="1.5"/>
+  <rect x="40" y="299" width="190" height="2.5" fill="url(#scan)" opacity="0.9">
+    <animate attributeName="x" values="-190;1240" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="196" height="48" viewBox="0 0 196 48" role="img" aria-label="留白阅读">
-  <rect x="1" y="1" width="194" height="46" rx="12" fill="#111A17" stroke="#8A402C" stroke-width="1.5"/>
-  <g transform="translate(18 14)" fill="none" stroke="#FF8060" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 5.5v15"/>
-    <path d="M2.5 18.5A1.5 1.5 0 0 1 1 17V3.5A1.5 1.5 0 0 1 2.5 2H7a4 4 0 0 1 5 4 4 4 0 0 1 5-4h4.5A1.5 1.5 0 0 1 23 3.5V17a1.5 1.5 0 0 1-1.5 1.5H16a3 3 0 0 0-4 2 3 3 0 0 0-4-2z"/>
-  </g>
-  <text x="48" y="30" fill="#FFE7DF" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">留白阅读</text>
-  <path d="M163 17L172 26M165 26H172V19" fill="none" stroke="#FF8060" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
