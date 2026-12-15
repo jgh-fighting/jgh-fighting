@@ -28,9 +28,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Chtml%2Ccss%2Cgit%2Cgithub%2Cchrome&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Chtml%2Ccss%2Cgit%2Cgithub%2Cchrome&amp;theme=light">
-    <img src="https://skillicons.dev/icons?i=js%2Chtml%2Ccss%2Cgit%2Cgithub%2Cchrome&amp;theme=light" alt="JavaScript、HTML、CSS、Git、GitHub、Chrome 扩展">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Chtml%2Ccss%2Cgit%2Cgithub&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Chtml%2Ccss%2Cgit%2Cgithub&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=js%2Chtml%2Ccss%2Cgit%2Cgithub&amp;theme=light" alt="JavaScript、HTML、CSS、Git、GitHub">
   </picture>
 </p>
 
