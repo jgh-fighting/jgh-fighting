@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img" aria-label="光谱折射装饰线">
+  <defs>
+    <linearGradient id="in" gradientUnits="userSpaceOnUse" x1="80" y1="32" x2="466" y2="32">
+      <stop offset="0" stop-color="#0F766E" stop-opacity="0"/><stop offset="0.7" stop-color="#0F766E" stop-opacity="0.45"/><stop offset="1" stop-color="#0F766E" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="out0" gradientUnits="userSpaceOnUse" x1="530" y1="30" x2="920" y2="12"><stop offset="0" stop-color="#0F766E" stop-opacity="0.9"/><stop offset="1" stop-color="#0F766E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="out1" gradientUnits="userSpaceOnUse" x1="530" y1="31" x2="920" y2="25"><stop offset="0" stop-color="#1D7EA3" stop-opacity="0.9"/><stop offset="1" stop-color="#1D7EA3" stop-opacity="0"/></linearGradient>
+    <linearGradient id="out2" gradientUnits="userSpaceOnUse" x1="530" y1="32" x2="920" y2="38"><stop offset="0" stop-color="#B98928" stop-opacity="0.9"/><stop offset="1" stop-color="#B98928" stop-opacity="0"/></linearGradient>
+    <linearGradient id="out3" gradientUnits="userSpaceOnUse" x1="526" y1="33" x2="920" y2="52"><stop offset="0" stop-color="#D95F3F" stop-opacity="0.92"/><stop offset="1" stop-color="#D95F3F" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F766E" stop-opacity="0.22"/><stop offset="1" stop-color="#1D7EA3" stop-opacity="0.07"/></linearGradient>
+  </defs>
+
+  <path d="M80 32H468" fill="none" stroke="url(#in)" stroke-width="2" stroke-linecap="round"/>
+  <circle r="3" fill="#0F766E" opacity="0.8"><animateMotion dur="4.8s" repeatCount="indefinite" path="M80 32H468"/></circle>
+
+  <path d="M500 10L535 54H465Z" fill="url(#glass)" stroke="#0F766E" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M500 10V54" stroke="#FFFFFF" stroke-width="1.2" opacity="0.6"/>
+  <path d="M500 19L518 47H482Z" fill="none" stroke="#0F766E" stroke-width="0.9" opacity="0.3"/>
+
+  <g fill="none" stroke-width="1.8" stroke-linecap="round" opacity="0.92">
+    <path d="M528 30C620 26 760 20 920 12" stroke="url(#out0)"/>
+    <path d="M530 31C640 30 760 28 920 25" stroke="url(#out1)"/>
+    <path d="M530 32C640 34 760 36 920 38" stroke="url(#out2)"/>
+    <path d="M526 33C640 39 760 45 920 52" stroke="url(#out3)"/>
+  </g>
+
+  <g>
+    <circle cx="388" cy="18" r="1.8" fill="#0F766E" opacity="0.5"><animate attributeName="opacity" values="0.15;0.7;0.15" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="432" cy="45" r="1.6" fill="#D95F3F" opacity="0.5"><animate attributeName="opacity" values="0.6;0.1;0.6" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="600" cy="17" r="1.8" fill="#1D7EA3" opacity="0.5"><animate attributeName="opacity" values="0.15;0.65;0.15" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="664" cy="47" r="1.6" fill="#B98928" opacity="0.5"><animate attributeName="opacity" values="0.6;0.1;0.6" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="744" cy="14" r="1.8" fill="#0F766E" opacity="0.45"><animate attributeName="opacity" values="0.15;0.65;0.15" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="784" cy="49" r="1.6" fill="#D95F3F" opacity="0.45"><animate attributeName="opacity" values="0.6;0.1;0.6" dur="2.9s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
