@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Abb - Building calm, useful tools for the web</title>
+  <desc id="desc">Profile banner for Abb, an open source developer in Shenzhen, China and creator of Leaf Reader.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#27474A" opacity="0.72"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="320" rx="24" fill="#0B2022"/>
+  <rect width="1280" height="320" rx="24" fill="url(#dots)"/>
+
+  <rect x="64" y="46" width="360" height="34" rx="17" fill="#123B38" stroke="#1E5B53" stroke-width="1.5"/>
+  <text x="80" y="68" fill="#8FE0CE" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.25">JAVASCRIPT · BROWSER EXTENSIONS</text>
+
+  <text x="64" y="154" fill="#F3FBF8" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="72" font-weight="800">Abb</text>
+  <text x="214" y="151" fill="#86A9A3" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="500">/ jgh-fighting</text>
+  <text x="64" y="205" fill="#C7DFD9" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="25" font-weight="500" letter-spacing="0.1">Building calm, useful tools for the web.</text>
+
+  <g transform="translate(64 242)">
+    <path d="M8 1.5a4.5 4.5 0 0 0-4.5 4.5c0 3.2 4.5 8 4.5 8s4.5-4.8 4.5-8A4.5 4.5 0 0 0 8 1.5zm0 6.1a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z" fill="#72D8C2"/>
+    <text x="26" y="14" fill="#91B8B1" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="15.5" font-weight="500">Shenzhen, China</text>
+    <circle cx="174" cy="9" r="2.4" fill="#3F6761"/>
+    <text x="190" y="14" fill="#91B8B1" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="15.5" font-weight="500">Creator of Leaf Reader</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="904" y="54" width="308" height="212" rx="26" fill="#102C2F" stroke="#285155" stroke-width="2"/>
+  </g>
+  <circle cx="934" cy="80" r="5" fill="#F09379"/>
+  <circle cx="954" cy="80" r="5" fill="#F0C06C"/>
+  <circle cx="974" cy="80" r="5" fill="#6EDBC4"/>
+  <line x1="904" y1="100" x2="1212" y2="100" stroke="#214246" stroke-width="2"/>
+
+  <rect x="978" y="124" width="160" height="108" rx="26" fill="#168B7B"/>
+  <path d="M1031 163c12-5 25-4 35 4v41c-10-8-23-9-35-4z" fill="#F3FBF8"/>
+  <path d="M1101 163c-12-5-25-4-35 4v41c10-8 23-9 35-4z" fill="#A6E9D8"/>
+  <path d="M1066 167v41" stroke="#0D5B51" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1068 144c14-1 27 8 31 24-16 0-29-8-31-24z" fill="#F09379"/>
+
+  <g filter="url(#shadow)">
+    <rect x="852" y="184" width="112" height="46" rx="16" fill="#15383B" stroke="#2D5D59" stroke-width="2"/>
+  </g>
+  <text x="908" y="214" text-anchor="middle" fill="#7FE0CB" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700">&lt;/&gt;</text>
+
+  <g filter="url(#shadow)">
+    <rect x="1032" y="222" width="136" height="34" rx="17" fill="#E07A5F"/>
+  </g>
+  <text x="1100" y="244" text-anchor="middle" fill="#FFF8F4" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="13.5" font-weight="700">Leaf Reader</text>
+
+  <rect x="64" y="284" width="48" height="4" rx="2" fill="#F09379"/>
+</svg>
