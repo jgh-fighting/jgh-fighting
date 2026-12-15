@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
-  <title id="title">Abb - Creative Developer</title>
-  <desc id="desc">Neon HUD banner for Abb, a creative developer in Shenzhen building expressive browser interfaces.</desc>
+  <title id="title">折光 - 创意开发者</title>
+  <desc id="desc">折光的霓虹 HUD 个人横幅：深圳创意开发者，专注有生命力的浏览器界面。</desc>
   <defs>
     <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.15" fill="#2B5C55" opacity="0.48"/>
@@ -57,25 +57,25 @@
       <rect x="1212" y="212" width="3" height="3" opacity="0.7"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.1s" repeatCount="indefinite"/></rect>
     </g>
 
-    <text x="1216" y="42" text-anchor="end" fill="#5E8E86" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">PROFILE_01 // 2026</text>
+    <text x="1216" y="42" text-anchor="end" fill="#5E8E86" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">个人档案 // 2026</text>
 
-    <rect x="64" y="35" width="322" height="31" rx="15.5" fill="#0A211E" stroke="#1F4D47" stroke-width="1.4"/>
+    <rect x="64" y="35" width="238" height="31" rx="15.5" fill="#0A211E" stroke="#1F4D47" stroke-width="1.4"/>
     <circle cx="84" cy="50.5" r="4" fill="#6EFFD2">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="99" y="55.5" fill="#A9F3E3" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.45">CREATIVE DEVELOPER // SHENZHEN</text>
+    <text x="99" y="55.5" fill="#A9F3E3" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.2">创意开发者 // 深圳</text>
 
     <g opacity="0.28" filter="url(#softGlow)">
-      <text x="64" y="173" fill="#6EFFD2" font-family="Segoe UI, Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="-3">ABB</text>
+      <text x="64" y="180" fill="#6EFFD2" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="118" font-weight="900" letter-spacing="2">折光</text>
       <animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0;-3 0;0 0;0 0" dur="5.5s" repeatCount="indefinite"/>
     </g>
-    <text x="64" y="173" fill="url(#nameFill)" font-family="Segoe UI, Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="-3">ABB</text>
-    <text x="316" y="170" fill="#FF7D5D" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="23" font-weight="700" letter-spacing="1.2">// JGH-FIGHTING</text>
+    <text x="64" y="180" fill="url(#nameFill)" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="118" font-weight="900" letter-spacing="2">折光</text>
+    <text x="344" y="172" fill="#FF7D5D" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="23" font-weight="700" letter-spacing="1.2">// JGH-FIGHTING</text>
 
-    <text x="65" y="224" fill="#E8FFF8" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="1.1">I BUILD <tspan fill="#6EFFD2">INTERFACES</tspan> THAT FEEL <tspan fill="#FF8465">ALIVE.</tspan></text>
+    <text x="65" y="232" fill="#E8FFF8" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="26" font-weight="700" letter-spacing="1.5">用<tspan fill="#6EFFD2">代码</tspan>与设计，让界面<tspan fill="#FF8465">有生命力</tspan>。</text>
 
-    <text x="66" y="278" fill="#8FBBB3" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="18" letter-spacing="0.2">&gt; design × code × motion</text>
-    <rect x="336" y="260" width="11" height="21" rx="1.5" fill="#FF6B4A">
+    <text x="66" y="278" fill="#8FBBB3" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="500" letter-spacing="0.7">&gt; 设计 × 代码 × 动效</text>
+    <rect x="286" y="260" width="11" height="21" rx="1.5" fill="#FF6B4A">
       <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.44;0.5;0.94;1" dur="1.15s" repeatCount="indefinite"/>
     </rect>
 
@@ -99,11 +99,11 @@
       <path d="M938 248V264H954"/><path d="M1130 248V264H1114"/>
     </g>
 
-    <rect x="956" y="286" width="156" height="30" rx="15" fill="#0B2220" stroke="#295850" stroke-width="1.4"/>
-    <circle cx="974" cy="301" r="4" fill="#6EFFD2">
+    <rect x="970" y="286" width="128" height="30" rx="15" fill="#0B2220" stroke="#295850" stroke-width="1.4"/>
+    <circle cx="988" cy="301" r="4" fill="#6EFFD2">
       <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite"/>
     </circle>
-    <text x="988" y="305.5" fill="#9FEFDD" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.25">SYSTEM ONLINE</text>
+    <text x="1002" y="305.5" fill="#9FEFDD" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">系统在线</text>
   </g>
   <rect x="1" y="1" width="1278" height="338" rx="23" fill="none" stroke="#1B443E" stroke-width="2"/>
 </svg>

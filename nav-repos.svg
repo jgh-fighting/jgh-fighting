@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="196" height="48" viewBox="0 0 196 48" role="img" aria-label="Repositories">
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="48" viewBox="0 0 196 48" role="img" aria-label="代码仓库">
   <rect x="1" y="1" width="194" height="46" rx="12" fill="#071413" stroke="#245149" stroke-width="1.5"/>
   <g transform="translate(18 14)" fill="none" stroke="#59D7FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H20v17H5.5A2.5 2.5 0 0 0 3 22.5z"/>
     <path d="M3 20.5A2.5 2.5 0 0 1 5.5 18H20v4H5.5A2.5 2.5 0 0 1 3 20.5z"/>
   </g>
-  <text x="48" y="30" fill="#E8FFF8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.9">REPOSITORIES</text>
+  <text x="48" y="30" fill="#E8FFF8" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">代码仓库</text>
 </svg>
