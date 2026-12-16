@@ -5,7 +5,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="avatar-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="avatar-light.svg">
-    <img src="avatar-light.svg" width="156" height="156" alt="个人头像与动态粒子轨道">
+    <img src="avatar-light.svg" width="156" height="156" alt="个人头像与环绕流星">
   </picture>
 </p>
 
