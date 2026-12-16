@@ -116,18 +116,23 @@ function renderButton(stats, metric, theme) {
 const stats = await collect();
 const version = createHash("sha1").update(JSON.stringify([stats.repos, stats.followers, stats.following, stats.contributions, stats.commits, stats.issues])).digest("hex").slice(0, 8);
 fs.writeFileSync(path.join(ROOT, "stats.json"), `${JSON.stringify(stats, null, 2)}\n`, "utf8");
-const statPattern = /^stat-(?:repos|followers|following|contributions|commits|issues)-(?:light|dark)(?:-[a-f0-9]{8})?\.svg$/;
+const readmePath = path.join(ROOT, "README.md");
+const source = fs.existsSync(readmePath) ? fs.readFileSync(readmePath, "utf8") : "";
+const previousVersion = source.match(/stat-(?:repos|followers|following|contributions|commits|issues)-(?:light|dark)-([a-f0-9]{8})\.svg/)?.[1] ?? null;
+const versionsToKeep = new Set([version, previousVersion].filter(Boolean));
+const legacyPattern = /^stat-(?:repos|followers|following|contributions|commits|issues)-(?:light|dark)\.svg$/;
+const versionedPattern = /^stat-(?:repos|followers|following|contributions|commits|issues)-(?:light|dark)-([a-f0-9]{8})\.svg$/;
 for (const file of fs.readdirSync(ROOT)) {
-  if (statPattern.test(file)) fs.rmSync(path.join(ROOT, file));
+  if (legacyPattern.test(file)) fs.rmSync(path.join(ROOT, file));
+  const match = file.match(versionedPattern);
+  if (match && !versionsToKeep.has(match[1])) fs.rmSync(path.join(ROOT, file));
 }
 for (const theme of ["light", "dark"]) {
   for (const metric of metrics) {
     fs.writeFileSync(path.join(ROOT, `stat-${metric.key}-${theme}-${version}.svg`), renderButton(stats, metric, theme), "utf8");
   }
 }
-const readmePath = path.join(ROOT, "README.md");
-if (fs.existsSync(readmePath)) {
-  const source = fs.readFileSync(readmePath, "utf8");
+if (source) {
   const next = source.replace(/(stat-(?:repos|followers|following|contributions|commits|issues)-(?:light|dark))(?:-[a-f0-9]{8})?\.svg(?:\?v=[a-f0-9]+)?/g, `$1-${version}.svg`);
   if (next !== source) fs.writeFileSync(readmePath, next, "utf8");
 }
