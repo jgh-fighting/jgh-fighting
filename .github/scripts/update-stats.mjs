@@ -21,6 +21,25 @@ async function getJson(url) {
   return response.json();
 }
 
+async function getText(url) {
+  const response = await fetch(url, {
+    headers: {
+      ...headers,
+      Accept: "text/html,application/xhtml+xml",
+      "Accept-Language": "en-US,en;q=0.9"
+    }
+  });
+  if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
+  return response.text();
+}
+
+async function getContributions() {
+  const html = await getText(`https://github.com/users/${USER}/contributions`);
+  const match = html.match(/id="js-contribution-activity-description"[^>]*>\s*([\d,]+)\s+contributions\s+in\s+the\s+last\s+year/i);
+  if (!match) throw new Error("contribution total not found");
+  return Number(match[1].replace(/,/g, ""));
+}
+
 function readPrevious() {
   try {
     return JSON.parse(fs.readFileSync(path.join(ROOT, "stats.json"), "utf8"));
@@ -41,7 +60,7 @@ async function collect() {
   };
   const [user, contributions, issues, commits] = await Promise.all([
     safe(() => getJson(`https://api.github.com/users/${USER}`), { public_repos: prev.repos, followers: prev.followers, following: prev.following }),
-    safe(() => getJson(`https://github-contributions-api.jogruber.de/v4/${USER}?y=last`), { total: { lastYear: prev.contributions } }),
+    safe(() => getContributions(), prev.contributions),
     safe(() => getJson(`https://api.github.com/search/issues?q=${encodeURIComponent(`author:${USER} type:issue`)}&per_page=1`), { total_count: prev.issues }),
     safe(() => getJson(`https://api.github.com/search/commits?q=${encodeURIComponent(`author:${USER} -repo:${USER}/${USER}`)}&per_page=1`), { total_count: prev.commits })
   ]);
@@ -50,7 +69,7 @@ async function collect() {
     repos: Number(user.public_repos ?? prev.repos ?? 0),
     followers: Number(user.followers ?? prev.followers ?? 0),
     following: Number(user.following ?? prev.following ?? 0),
-    contributions: Number(contributions.total?.lastYear ?? prev.contributions ?? 0),
+    contributions: Number(contributions ?? prev.contributions ?? 0),
     commits: Number(commits.total_count ?? prev.commits ?? 0),
     issues: Number(issues.total_count ?? prev.issues ?? 0),
     updated: now.replace("-", ".")
