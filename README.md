@@ -16,12 +16,12 @@
   <a href="https://github.com/jgh-fighting/leaf-reader/issues"><img src="https://img.shields.io/badge/%E5%8F%8D%E9%A6%88-%E6%8F%90%E4%BA%A4%E5%BB%BA%E8%AE%AE-C95A3C?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="反馈建议"></a>
 </p>
 
-<!-- 流光波形分隔线 -->
+<!-- 流星雨分隔线 -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="accent-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="accent-light.svg">
-    <img src="accent-light.svg" width="100%" alt="动态流光波形与星芒">
+    <img src="accent-light.svg" width="100%" alt="动态流星雨与星河粒子">
   </picture>
 </p>
 
