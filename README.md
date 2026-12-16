@@ -35,4 +35,3 @@
   <a href="https://github.com/search?q=author%3Ajgh-fighting%20type%3Aissue&amp;type=issues"><picture><source media="(prefers-color-scheme: dark)" srcset="stat-issues-dark-bca40d6a.svg"><source media="(prefers-color-scheme: light)" srcset="stat-issues-light-bca40d6a.svg"><img src="stat-issues-light-bca40d6a.svg" width="122" height="73" alt="议题"></picture></a>
 </p>
 
-<p align="center"><sub>设计 × 代码 × 动效　·　持续交付</sub></p>
