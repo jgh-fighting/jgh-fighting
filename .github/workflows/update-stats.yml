@@ -28,12 +28,12 @@ jobs:
 
       - name: Commit changes
         run: |
-          if git diff --quiet -- stats.json stats-*.svg README.md; then
+          if git diff --quiet -- stats.json stat-*.svg README.md; then
             echo "Stats are up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats.json stats-*.svg README.md
+          git add stats.json stat-*.svg README.md
           git commit -m "Update GitHub stats"
           git push

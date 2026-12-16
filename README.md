@@ -25,14 +25,14 @@
   </picture>
 </p>
 
-<!-- GitHub 实时数据：桌面 6 列平铺，手机 3×2 网格 -->
+<!-- GitHub 实时数据：6 个可点击按钮，自动同步 -->
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="stats-mobile-dark.svg?v=6109a2e2">
-    <source media="(max-width: 600px)" srcset="stats-mobile-light.svg?v=6109a2e2">
-    <source media="(prefers-color-scheme: dark)" srcset="stats-desktop-dark.svg?v=6109a2e2">
-    <img src="stats-desktop-light.svg?v=6109a2e2" width="100%" alt="GitHub 数据：公开仓库、关注者、关注、年度贡献、提交与议题">
-  </picture>
+  <a href="https://github.com/jgh-fighting?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stat-repos-dark.svg?v=d9952e1c"><source media="(prefers-color-scheme: light)" srcset="stat-repos-light.svg?v=d9952e1c"><img src="stat-repos-light.svg?v=d9952e1c" width="122" height="73" alt="公开仓库"></picture></a>&nbsp;
+  <a href="https://github.com/jgh-fighting?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="stat-followers-dark.svg?v=d9952e1c"><source media="(prefers-color-scheme: light)" srcset="stat-followers-light.svg?v=d9952e1c"><img src="stat-followers-light.svg?v=d9952e1c" width="122" height="73" alt="关注者"></picture></a>&nbsp;
+  <a href="https://github.com/jgh-fighting?tab=following"><picture><source media="(prefers-color-scheme: dark)" srcset="stat-following-dark.svg?v=d9952e1c"><source media="(prefers-color-scheme: light)" srcset="stat-following-light.svg?v=d9952e1c"><img src="stat-following-light.svg?v=d9952e1c" width="122" height="73" alt="关注"></picture></a>&nbsp;
+  <a href="https://github.com/jgh-fighting?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="stat-contributions-dark.svg?v=d9952e1c"><source media="(prefers-color-scheme: light)" srcset="stat-contributions-light.svg?v=d9952e1c"><img src="stat-contributions-light.svg?v=d9952e1c" width="122" height="73" alt="年度贡献"></picture></a>&nbsp;
+  <a href="https://github.com/jgh-fighting/leaf-reader/commits/main/"><picture><source media="(prefers-color-scheme: dark)" srcset="stat-commits-dark.svg?v=d9952e1c"><source media="(prefers-color-scheme: light)" srcset="stat-commits-light.svg?v=d9952e1c"><img src="stat-commits-light.svg?v=d9952e1c" width="122" height="73" alt="提交"></picture></a>&nbsp;
+  <a href="https://github.com/search?q=author%3Ajgh-fighting%20type%3Aissue&amp;type=issues"><picture><source media="(prefers-color-scheme: dark)" srcset="stat-issues-dark.svg?v=d9952e1c"><source media="(prefers-color-scheme: light)" srcset="stat-issues-light.svg?v=d9952e1c"><img src="stat-issues-light.svg?v=d9952e1c" width="122" height="73" alt="议题"></picture></a>
 </p>
 
 <p align="center"><sub>设计 × 代码 × 动效　·　持续交付</sub></p>
