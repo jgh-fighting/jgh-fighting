@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";
+import { createHash } from "node:crypto";
 
 const USER = process.env.GITHUB_USER || "jgh-fighting";
 const TOKEN = process.env.GITHUB_TOKEN || "";
@@ -127,9 +128,16 @@ function renderMobile(stats, theme) {
 }
 
 const stats = await collect();
+const version = createHash("sha1").update(JSON.stringify([stats.repos, stats.followers, stats.following, stats.contributions, stats.commits, stats.issues])).digest("hex").slice(0, 8);
 fs.writeFileSync(path.join(ROOT, "stats.json"), `${JSON.stringify(stats, null, 2)}\n`, "utf8");
 for (const theme of ["light", "dark"]) {
   fs.writeFileSync(path.join(ROOT, `stats-desktop-${theme}.svg`), renderDesktop(stats, theme), "utf8");
   fs.writeFileSync(path.join(ROOT, `stats-mobile-${theme}.svg`), renderMobile(stats, theme), "utf8");
 }
-console.log("updated stats", stats);
+const readmePath = path.join(ROOT, "README.md");
+if (fs.existsSync(readmePath)) {
+  const source = fs.readFileSync(readmePath, "utf8");
+  const next = source.replace(/(stats-(?:desktop|mobile)-(?:light|dark)\.svg)(?:\?v=[a-f0-9]+)?/g, `$1?v=${version}`);
+  if (next !== source) fs.writeFileSync(readmePath, next, "utf8");
+}
+console.log("updated stats", stats, "version", version);

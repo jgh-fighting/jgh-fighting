@@ -28,10 +28,10 @@
 <!-- GitHub 实时数据：桌面 6 列平铺，手机 3×2 网格 -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="stats-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="stats-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="stats-desktop-dark.svg">
-    <img src="stats-desktop-light.svg" width="100%" alt="GitHub 数据：公开仓库、关注者、关注、年度贡献、提交与议题">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="stats-mobile-dark.svg?v=6109a2e2">
+    <source media="(max-width: 600px)" srcset="stats-mobile-light.svg?v=6109a2e2">
+    <source media="(prefers-color-scheme: dark)" srcset="stats-desktop-dark.svg?v=6109a2e2">
+    <img src="stats-desktop-light.svg?v=6109a2e2" width="100%" alt="GitHub 数据：公开仓库、关注者、关注、年度贡献、提交与议题">
   </picture>
 </p>
 
