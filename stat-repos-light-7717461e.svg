@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="90" viewBox="0 0 150 90" role="img" aria-label="公开仓库 4">
-  <title>公开仓库 4</title>
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06102B"/><stop offset="1" stop-color="#0A1B45"/></linearGradient></defs>
-  <rect x="1.5" y="1.5" width="147" height="87" rx="14" fill="url(#bg)" stroke="#2A4AB0" stroke-width="1.5"/>
-  <rect x="15" y="16" width="22" height="3" rx="1.5" fill="#3A7BFF"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.2s" repeatCount="indefinite"/></rect>
-  <path d="M124 25L136 13M126 13H136V23" fill="none" stroke="#B9E6FE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
-  <text x="15" y="57" fill="#F2F8FF" font-family="Consolas, Microsoft YaHei UI, PingFang SC, monospace" font-size="38" font-weight="800">04</text>
-  <text x="15" y="78" fill="#B6C8EC" font-family="Microsoft YaHei UI, PingFang SC, Noto Sans SC, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.8">公开仓库</text>
-</svg>
